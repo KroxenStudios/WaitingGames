@@ -9,113 +9,324 @@
   <link rel="icon" href="Asphalt%20Arkade/images/asphalt_arkade.ico" sizes="any">
   <link rel="stylesheet" href="styles.css">
   <script src="i18n.js"></script>
-  <script>try { const t = localStorage.getItem("wg-theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+  <script>
+    try {
+      const t = localStorage.getItem("wg-theme");
+      if (t) document.documentElement.dataset.theme = t;
+    } catch (e) {}
+  </script>
 </head>
+
 <body>
   <div class="switches">
-    <button class="theme-switch lang-switch" id="langSwitch" aria-label="Sprache wechseln / Switch language">DE | EN</button>
-    <button class="theme-switch" id="themeSwitch" role="switch" aria-checked="false" aria-label="Farbschema wechseln"><span id="themeLabel">Dunkel</span><span class="track"></span></button>
+    <button class="theme-switch lang-switch" id="langSwitch"
+      aria-label="Sprache wechseln / Switch language">DE | EN</button>
+    <button class="theme-switch" id="themeSwitch" role="switch"
+      aria-checked="false" aria-label="Farbschema wechseln">
+      <span id="themeLabel">Dunkel</span>
+      <span class="track"></span>
+    </button>
   </div>
+
   <header>
     <div class="brand">KroxenStudios</div>
     <h1>Waiting Games</h1>
-    <p data-en="Small games for in between – right in the browser, no installation.">Kleine Spiele für zwischendurch – direkt im Browser, ohne Installation.</p>
+    <p data-en="Small games for in between – right in the browser, no installation.">
+      Kleine Spiele für zwischendurch – direkt im Browser, ohne Installation.
+    </p>
   </header>
 
   <main class="games">
     <a class="card" href="Asphalt%20Arkade/index.html">
-      <div class="thumb t-asphalt"><img src="Asphalt%20Arkade/images/asphalt_arkade.png" alt=""></div>
+      <div class="thumb t-asphalt">
+        <img src="Asphalt%20Arkade/images/asphalt_arkade.png" alt="">
+      </div>
       <h2>Asphalt Arkade</h2>
-      <p data-en="Drift through a huge city, collect money, buy new cars and escape your pursuers.">Drifte durch eine riesige Stadt, sammle Geld, kaufe neue Autos und entkomme deinen Verfolgern.</p>
-      <div class="tags"><span data-en="Racing">Rennen</span><span>Drift</span><span data-en="8 cars">8 Autos</span></div>
+      <p data-en="Drift through a huge city, collect money, buy new cars and escape your pursuers.">
+        Drifte durch eine riesige Stadt, sammle Geld, kaufe neue Autos und entkomme deinen Verfolgern.
+      </p>
+      <div class="tags">
+        <span data-en="Racing">Rennen</span>
+        <span>Drift</span>
+        <span data-en="8 cars">8 Autos</span>
+      </div>
       <div class="play" data-en="PLAY">SPIELEN</div>
     </a>
 
     <a class="card" href="Mattenwurf/index.html">
-      <div class="thumb t-matte"><img src="Mattenwurf/images/mattenwurf.png" alt=""></div>
+      <div class="thumb t-matte">
+        <img src="Mattenwurf/images/mattenwurf.png" alt="">
+      </div>
       <h2>Mattenwurf</h2>
-      <p data-en="Ride through the suburbs and deliver newspapers">Fahre durch die Vorstadt und liefer Zeitungen aus</p>
-      <div class="tags"><span data-en="Skill">Geschicklichkeit</span><span data-en="Aiming">Zielen</span><span>Upgrades</span></div>
+      <p data-en="Ride through the suburbs and deliver newspapers">
+        Fahre durch die Vorstadt und liefer Zeitungen aus
+      </p>
+      <div class="tags">
+        <span data-en="Skill">Geschicklichkeit</span>
+        <span data-en="Aiming">Zielen</span>
+        <span>Upgrades</span>
+      </div>
       <div class="play" data-en="PLAY">SPIELEN</div>
     </a>
+
     <a class="card" href="e-scooter-klicker/index.html">
-      <div class="thumb t-scooter"><img src="e-scooter-klicker/images/escooter.png" alt=""></div>
+      <div class="thumb t-scooter">
+        <img src="e-scooter-klicker/images/escooter.png" alt="">
+      </div>
       <h2>E-Scooter Klicker</h2>
-      <p data-en="Click the e-scooter, build up your fleet and buy power-ups">Klicke den E-Scooter, baue deine Flotte auf und kaufe Power-ups</p>
-      <div class="tags"><span data-en="Clicker">Klicker</span><span>Idle</span><span>Power-ups</span></div>
+      <p data-en="Click the e-scooter, build up your fleet and buy power-ups">
+        Klicke den E-Scooter, baue deine Flotte auf und kaufe Power-ups
+      </p>
+      <div class="tags">
+        <span data-en="Clicker">Klicker</span>
+        <span>Idle</span>
+        <span>Power-ups</span>
+      </div>
       <div class="play" data-en="PLAY">SPIELEN</div>
     </a>
+
     <a class="card" href="MultiplayerRoom/index.html">
-      <div class="thumb t-room"><img src="MultiplayerRoom/images/bastelkarre.png" alt=""></div>
+      <div class="thumb t-room">
+        <img src="MultiplayerRoom/images/bastelkarre.png" alt="">
+      </div>
       <h2>Junkwing</h2>
-      <p data-en="Build a vehicle from blocks, wheels, engines and wings on your parking lot, then drive and fly online with others">Bau auf deinem Parkplatz ein Fahrzeug aus Blöcken, Rädern, Triebwerken und Flügeln und fahr und flieg online mit anderen</p>
-      <div class="tags"><span>Multiplayer</span><span data-en="Building">Bauen</span><span data-en="Physics">Physik</span><span data-en="Space">Weltall</span></div>
+      <p data-en="Build a vehicle from blocks, wheels, engines and wings on your parking lot, then drive and fly online with others">
+        Bau auf deinem Parkplatz ein Fahrzeug aus Blöcken, Rädern, Triebwerken und Flügeln und fahr und flieg online mit anderen
+      </p>
+      <div class="tags">
+        <span>Multiplayer</span>
+        <span data-en="Building">Bauen</span>
+        <span data-en="Physics">Physik</span>
+        <span data-en="Space">Weltall</span>
+      </div>
       <div class="play" data-en="PLAY">SPIELEN</div>
     </a>
   </main>
 
-<footer>
-  © KroxenStudios ·
-  <a href="info.html" data-en="About">Über das Projekt (EN)</a> ·
-  <a href="https://bastelkarre-online.kroxenstudios.workers.dev/konto.html" data-en="Account">Konto</a> ·
-  <a href="privacy.html" data-en="Privacy">Datenschutz</a>
-</footer>
+  <footer>
+    © KroxenStudios ·
+    <a href="info.html" data-en="About">Über das Projekt (EN)</a> ·
+    <a href="https://bastelkarre-online.kroxenstudios.workers.dev/konto.html"
+      data-en="Account">Konto</a> ·
+    <a href="privacy.html" data-en="Privacy">Datenschutz</a>
+  </footer>
 
   <script>
     (() => {
-      const root = document.documentElement, btn = document.getElementById('themeSwitch'), label = document.getElementById('themeLabel');
-      const mq = matchMedia('(prefers-color-scheme: light)');
-      const isLight = () => (root.dataset.theme || (mq.matches ? 'light' : 'dark')) === 'light';
+      const root = document.documentElement;
+      const btn = document.getElementById("themeSwitch");
+      const label = document.getElementById("themeLabel");
+      const mq = matchMedia("(prefers-color-scheme: light)");
+
+      const isLight = () =>
+        (root.dataset.theme || (mq.matches ? "light" : "dark")) === "light";
+
       const sync = () => {
         const light = isLight();
-        btn.setAttribute('aria-checked', light);
-        label.textContent = light ? 'Beige' : WG.L('Dunkelblau', 'Dark blue');
-        for (const m of document.querySelectorAll('meta[name=theme-color]')) m.content = light ? '#f1e8d6' : '#10151c';
+        btn.setAttribute("aria-checked", light);
+        label.textContent = light ? "Beige" : WG.L("Dunkelblau", "Dark blue");
+
+        for (const meta of document.querySelectorAll('meta[name="theme-color"]')) {
+          meta.content = light ? "#f1e8d6" : "#10151c";
+        }
       };
-      if (WG.lang === 'en') {
-        for (const el of document.querySelectorAll('[data-en]')) el.textContent = el.dataset.en;
-        document.querySelector('.switches [aria-label^="Sprache"]').setAttribute('aria-label', 'Switch language');
-        btn.setAttribute('aria-label', 'Switch colour scheme');
+
+      if (WG.lang === "en") {
+        for (const el of document.querySelectorAll("[data-en]")) {
+          el.textContent = el.dataset.en;
+        }
+        document.querySelector(".switches [aria-label^='Sprache']")
+          .setAttribute("aria-label", "Switch language");
+        btn.setAttribute("aria-label", "Switch colour scheme");
       }
-      document.getElementById('langSwitch').innerHTML = WG.lang === 'de' ? '<b>DE</b> | EN' : 'DE | <b>EN</b>';
-      document.getElementById('langSwitch').onclick = () => WG.set(WG.lang === 'de' ? 'en' : 'de');
+
+      const langSwitch = document.getElementById("langSwitch");
+      langSwitch.innerHTML = WG.lang === "de" ? "<b>DE</b> | EN" : "DE | <b>EN</b>";
+      langSwitch.onclick = () => WG.set(WG.lang === "de" ? "en" : "de");
+
       btn.onclick = () => {
-        const t = isLight() ? 'dark' : 'light';
-        root.dataset.theme = t;
-        try { localStorage.setItem('wg-theme', t); } catch (e) {}
+        const theme = isLight() ? "dark" : "light";
+        root.dataset.theme = theme;
+        try {
+          localStorage.setItem("wg-theme", theme);
+        } catch (e) {}
         sync();
       };
-      mq.addEventListener('change', sync);
+
+      mq.addEventListener("change", sync);
       sync();
     })();
   </script>
-  <div id="startBanner" hidden>
-    <span data-en="This website uses GoatCounter for anonymous statistical purposes. No cookies are used.">Diese Website verwendet GoatCounter zu anonymen statistischen Zwecken. Es werden keine Cookies verwendet.</span>
-    <a href="privacy.html" data-en="Privacy">Datenschutz</a>
-    <button id="startBannerOk">OK</button>
+
+  <div id="startPopup" hidden role="dialog" aria-modal="true"
+    aria-labelledby="popupTitle" aria-describedby="popupText">
+    <div class="popup-content">
+      <h2 id="popupTitle"></h2>
+      <p id="popupText"></p>
+
+      <div class="popup-actions">
+        <label for="popupLanguage" id="languageLabel"></label>
+        <select id="popupLanguage"></select>
+        <button id="popupOk"></button>
+      </div>
+    </div>
   </div>
+
   <style>
-    #startBanner { position: fixed; left: 0; right: 0; bottom: 0; z-index: 9999; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: center; padding: 10px 16px; background: #1f2a33; color: #e6e9ec; font: 13px/1.4 system-ui, sans-serif; box-shadow: 0 -2px 12px rgba(0,0,0,.4); }
-    #startBanner[hidden] { display: none; }
-    #startBanner a { color: #68a8ff; }
-    #startBanner button { padding: 4px 14px; cursor: pointer; background: #ffd166; color: #14171a; border: 0; border-radius: 4px; font-weight: bold; }
+    #startPopup {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      display: grid;
+      place-items: center;
+      padding: 20px;
+      background: rgba(0, 0, 0, .65);
+      font: 14px/1.5 system-ui, sans-serif;
+    }
+
+    #startPopup[hidden] {
+      display: none;
+    }
+
+    .popup-content {
+      width: min(440px, 100%);
+      padding: 24px;
+      color: #e6e9ec;
+      background: #1f2a33;
+      border: 1px solid rgba(255, 255, 255, .12);
+      border-radius: 12px;
+      box-shadow: 0 12px 40px rgba(0, 0, 0, .45);
+    }
+
+    .popup-content h2 {
+      margin: 0 0 10px;
+      color: #ffd166;
+      font-size: 1.35rem;
+    }
+
+    .popup-content p {
+      margin: 0 0 20px;
+    }
+
+    .popup-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    #popupLanguage {
+      flex: 1;
+      min-width: 120px;
+      padding: 7px;
+      color: #e6e9ec;
+      background: #10151c;
+      border: 1px solid #52616d;
+      border-radius: 5px;
+    }
+
+    #popupOk {
+      padding: 7px 18px;
+      cursor: pointer;
+      color: #14171a;
+      background: #ffd166;
+      border: 0;
+      border-radius: 5px;
+      font-weight: bold;
+    }
   </style>
+
   <script>
     (() => {
-      const b = document.getElementById('startBanner');
-      if (WG.lang === 'en') for (const el of b.querySelectorAll('[data-en]')) el.textContent = el.dataset.en;
-      let seen = false;
-      try { seen = localStorage.getItem('wg-notice') === '1'; } catch (e) {}
-      if (!seen) b.hidden = false;
-      document.getElementById('startBannerOk').onclick = () => {
-        b.hidden = true;
-        try { localStorage.setItem('wg-notice', '1'); } catch (e) {}
-      };
-      const h = location.hostname;
-      if (!/^https?:$/.test(location.protocol) || h === 'localhost' || h === '127.0.0.1') return;
-      new Image().src = 'https://kroxenstudios.goatcounter.com/count?p=' + encodeURIComponent('/waiting-games') + '&rnd=' + Math.random().toString(36).slice(2);
+      const popupTexte = {
+        de: {
+          titel: "Ende der Entwicklung",
+          text: "Die Entwicklung von WaitingGames endet am 12.12.2026. Die Website bleibt weiterhin wie gewohnt nutzbar. Die Entwicklung von Junkwing läuft weiterhin.",
+          sprache: "Deutsch",
+          ok: "Okay"
+        },
+        en: {
+          titel: "End of Development",
+          text: "Development of WaitingGames will end on December 12, 2026. The website will remain available and continue to work as usual. Development of Junkwing will continue.",
+          sprache: "English",
+          ok: "Okay"
+        },
+
+      const popup = document.getElementById("startPopup");
+      const auswahl = document.getElementById("popupLanguage");
+      const okButton = document.getElementById("popupOk");
+
+      let gespeicherteSprache = null;
+      let popupSchonGesehen = false;
+
+      try {
+        gespeicherteSprache = localStorage.getItem("popup-language");
+        popupSchonGesehen = localStorage.getItem("popup-seen") === "1";
+      } catch (e) {}
+
+      const browserSprache = navigator.language.slice(0, 2);
+
+      let sprache = gespeicherteSprache && popupTexte[gespeicherteSprache]
+        ? gespeicherteSprache
+        : (popupTexte[browserSprache] ? browserSprache : "en");
+
+      for (const code of Object.keys(popupTexte)) {
+        const option = document.createElement("option");
+        option.value = code;
+        option.textContent = code.toUpperCase();
+        auswahl.appendChild(option);
+      }
+
+      function aktualisierePopup() {
+        const text = popupTexte[sprache];
+
+        auswahl.value = sprache;
+        document.getElementById("popupTitle").textContent = text.titel;
+        document.getElementById("popupText").textContent = text.text;
+        document.getElementById("languageLabel").textContent = text.sprache;
+        okButton.textContent = text.ok;
+      }
+
+      auswahl.addEventListener("change", () => {
+        sprache = auswahl.value;
+
+        try {
+          localStorage.setItem("popup-language", sprache);
+        } catch (e) {}
+
+        aktualisierePopup();
+      });
+
+      okButton.addEventListener("click", () => {
+        popup.hidden = true;
+
+        try {
+          localStorage.setItem("popup-seen", "1");
+        } catch (e) {}
+      });
+
+      aktualisierePopup();
+
+      if (!popupSchonGesehen) {
+        popup.hidden = false;
+        okButton.focus();
+      }
+
+
+      const hostname = location.hostname;
+
+      if (
+        /^https?:$/.test(location.protocol) &&
+        hostname !== "localhost" &&
+        hostname !== "127.0.0.1"
+      ) {
+        new Image().src =
+          "https://kroxenstudios.goatcounter.com/count?p=" +
+          encodeURIComponent("/waiting-games") +
+          "&rnd=" +
+          Math.random().toString(36).slice(2);
+      }
     })();
   </script>
 </body>
 </html>
-

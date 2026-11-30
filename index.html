@@ -259,11 +259,6 @@
       let gespeicherteSprache = null;
       let popupSchonGesehen = false;
 
-      try {
-        gespeicherteSprache = localStorage.getItem("popup-language");
-        popupSchonGesehen = localStorage.getItem("popup-seen") === "1";
-      } catch (e) {}
-
       const browserSprache = navigator.language.slice(0, 2);
 
       let sprache = gespeicherteSprache && popupTexte[gespeicherteSprache]
@@ -287,22 +282,23 @@
         okButton.textContent = text.ok;
       }
 
-      auswahl.addEventListener("change", () => {
-        sprache = auswahl.value;
-
-        try {
-          localStorage.setItem("popup-language", sprache);
-        } catch (e) {}
-
+        auswahl.addEventListener("change", () => {
+          sprache = auswahl.value;
+        
+          try {
+            localStorage.setItem("popup-language", sprache);
+          } catch (e) {}
+        
+          aktualisierePopup();
+        });
+        
+        okButton.addEventListener("click", () => {
+          popup.hidden = true;
+        });
+        
         aktualisierePopup();
-      });
+        popup.hidden = false;
 
-      okButton.addEventListener("click", () => {
-        popup.hidden = true;
-
-        try {
-          localStorage.setItem("popup-seen", "1");
-        } catch (e) {}
       });
 
       aktualisierePopup();

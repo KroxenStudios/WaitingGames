@@ -17,6 +17,6 @@ The pages are static. Put the folder on any web server (e.g. GitHub Pages) and o
 
 ## License
 
-The games in this repository are under [GPL-3.0](LICENSE).
+The games in this repository are under [Apache 2.0](LICENSE).
 
-Junkwing is no longer part of this repository. It lives in [KroxenStudios/jwing](https://github.com/KroxenStudios/jwing) under the PolyForm Noncommercial License 1.0.0. Copies of Junkwing you already received under the GPL-3.0 stay under it, see [NOTICE](NOTICE).
+Junkwing is no longer part of this repository. It lives in [KroxenStudios/jwing](https://github.com/KroxenStudios/jwing) under the PolyForm Noncommercial License 1.0.0. Copies of Junkwing you already received under the Apache 2.0 stay under it, see [NOTICE](NOTICE).
